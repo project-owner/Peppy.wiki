@@ -1,3 +1,3 @@
 <p align="center">
-  Welcome!
+[Welcome!](https://github.com/project-owner/Peppy.doc/wiki)
 </p>
